@@ -1,0 +1,1 @@
+INSERT INTO member VALUES (0,'이인선', '아이디', '비밀번호', '이메일');
